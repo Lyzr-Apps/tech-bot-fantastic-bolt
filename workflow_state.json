@@ -1,0 +1,41 @@
+{
+  "workflow_name": "Tech Explorer Studio",
+  "created_at": "2026-02-08",
+  "agents": {
+    "tech_content_manager": {
+      "agent_id": "6987f75df8f483cee28b9a5d",
+      "name": "Tech Content Manager",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "manages": [
+        "6987f6fa42d3c8e48a811501",
+        "6987f70ce4e3f4b304917cc7",
+        "6987f730f8f483cee28b9a5c"
+      ]
+    },
+    "tech_research_agent": {
+      "agent_id": "6987f6fa42d3c8e48a811501",
+      "name": "Tech Research Agent",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro"
+    },
+    "test_documentation_agent": {
+      "agent_id": "6987f70ce4e3f4b304917cc7",
+      "name": "Test Documentation Agent",
+      "type": "sub-agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "description_generator_agent": {
+      "agent_id": "6987f730f8f483cee28b9a5c",
+      "name": "Description Generator Agent",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    }
+  },
+  "workflow_status": "complete",
+  "total_agents": 4
+}

@@ -1,0 +1,73 @@
+{
+  "agent_name": "Test Documentation Agent",
+  "agent_id": "6987f70ce4e3f4b304917cc7",
+  "agent_purpose": "test_documentation",
+  "description": "Organized test reports with methodology, observations, metrics, issues, strengths, weaknesses, and recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "test_summary": "string",
+      "observations": [
+        "string"
+      ],
+      "results": "string",
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "test_summary": "VS Code extension testing with SQLite database connectivity and performance evaluation",
+      "observations": [
+        "Extension successfully connects with SQLite databases",
+        "Performance levels were excellent during testing",
+        "Initial setup issues encountered but successfully resolved",
+        "Documentation proved helpful in troubleshooting setup problems"
+      ],
+      "results": "The VS Code extension demonstrated strong compatibility with SQLite databases, establishing connections reliably. Performance metrics exceeded expectations throughout the testing period. While initial configuration presented some challenges, these were resolved by following the provided documentation, indicating that the setup process is well-documented and user issues are addressable through existing resources.",
+      "recommendations": [
+        "Consider improving the initial setup process to reduce configuration friction",
+        "Enhance quick-start guides to prevent common setup issues",
+        "Maintain current performance optimization practices",
+        "Document common setup issues and resolutions in a troubleshooting section"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Test Documentation Agent",
+      "timestamp": "2025-01-17T10:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T02:43:42.606909",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "test_summary": "VS Code extension testing with SQLite database connectivity and performance evaluation",
+      "observations": [
+        "Extension successfully connects with SQLite databases",
+        "Performance levels were excellent during testing",
+        "Initial setup issues encountered but successfully resolved",
+        "Documentation proved helpful in troubleshooting setup problems"
+      ],
+      "results": "The VS Code extension demonstrated strong compatibility with SQLite databases, establishing connections reliably. Performance metrics exceeded expectations throughout the testing period. While initial configuration presented some challenges, these were resolved by following the provided documentation, indicating that the setup process is well-documented and user issues are addressable through existing resources.",
+      "recommendations": [
+        "Consider improving the initial setup process to reduce configuration friction",
+        "Enhance quick-start guides to prevent common setup issues",
+        "Maintain current performance optimization practices",
+        "Document common setup issues and resolutions in a troubleshooting section"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Test Documentation Agent",
+      "timestamp": "2025-01-17T10:30:00Z"
+    }
+  },
+  "test_passed": true
+}

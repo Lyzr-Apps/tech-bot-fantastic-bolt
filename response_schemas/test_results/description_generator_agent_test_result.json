@@ -1,0 +1,57 @@
+{
+  "agent_name": "Description Generator Agent",
+  "agent_id": "6987f730f8f483cee28b9a5c",
+  "test_message": "Create a YouTube description for a video about Claude MCP servers with these resources: Official docs: https://modelcontextprotocol.io, GitHub: https://github.com/anthropics/mcp",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-08T02:42:14.524298",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "video_title": "Claude MCP Servers Explained: Setup, Features & Resources",
+      "description_hook": "Curious about Claude MCP servers and how they can power your next AI project? In this video, we break down everything you need to know about Model Context Protocol (MCP) servers\u2014what they are, how they work, and where to find the most reliable resources to get started.",
+      "timestamp_sections": [
+        "[00:00] Introduction",
+        "[01:15] What is MCP (Model Context Protocol)?",
+        "[03:40] Key Features of Claude MCP Servers",
+        "[06:10] Setting Up a Claude MCP Server",
+        "[09:00] Navigating the Official Docs",
+        "[12:20] Exploring the GitHub Repository",
+        "[14:30] Use Cases & Best Practices",
+        "[17:00] Troubleshooting and Community Support",
+        "[19:20] Final Thoughts & Next Steps"
+      ],
+      "main_description": "Welcome to our comprehensive guide on Claude MCP servers! \ud83d\ude80\n\nIn this video, we dive into the world of Model Context Protocol (MCP) and how Claude servers leverage it for advanced AI and machine learning workflows. Whether you're a developer, researcher, or tech enthusiast, this walkthrough will help you demystify MCP, learn the setup process, and connect you with top resources for further exploration.\n\n---\n\n\ud83d\udd39 **What You\u2019ll Learn:**\n- The fundamentals of MCP and why it matters\n- Key features and benefits of Claude MCP servers\n- Step-by-step setup guide \n- How to access and use official documentation\n- A tour of the open-source GitHub repo\n- Real-world use cases and troubleshooting tips\n\n---\n\n\ud83d\udcda **Essential Resources**\n- Official MCP Documentation: https://modelcontextprotocol.io\n- Claude MCP GitHub Repository: https://github.com/anthropics/mcp\n\nStay tuned for pro tips, community insights, and all you need to supercharge your projects with Claude MCP servers!",
+      "resources_section": [
+        "Official MCP Documentation: https://modelcontextprotocol.io",
+        "Claude MCP GitHub Repository: https://github.com/anthropics/mcp"
+      ],
+      "credits_section": [
+        "Video by [Your Channel Name]",
+        "MCP and Claude trademarks and technologies \u00a9 Anthropic",
+        "Thanks to the open-source community for their invaluable contributions"
+      ],
+      "social_links": [
+        "Twitter: https://twitter.com/yourhandle",
+        "GitHub: https://github.com/yourusername",
+        "Contact: your.email@example.com"
+      ],
+      "hashtags": [
+        "#ClaudeMCP",
+        "#ModelContextProtocol",
+        "#AI",
+        "#MachineLearning",
+        "#OpenSource",
+        "#Anthropic"
+      ],
+      "call_to_action": "\ud83d\udc4d Like what you see? Don\u2019t forget to like, subscribe, and drop your questions in the comments! Hit the bell \ud83d\udd14 for updates on all things MCP and AI.",
+      "full_formatted_description": "Curious about Claude MCP servers and how they can power your next AI project? In this video, we break down everything you need to know about Model Context Protocol (MCP) servers\u2014what they are, how they work, and where to find the most reliable resources to get started.\n\n\u23f0 TIMESTAMPS:\n[00:00] Introduction\n[01:15] What is MCP (Model Context Protocol)?\n[03:40] Key Features of Claude MCP Servers\n[06:10] Setting Up a Claude MCP Server\n[09:00] Navigating the Official Docs\n[12:20] Exploring the GitHub Repository\n[14:30] Use Cases & Best Practices\n[17:00] Troubleshooting and Community Support\n[19:20] Final Thoughts & Next Steps\n\n---\n\n\ud83c\udf1f **Video Overview**\nWelcome to our comprehensive guide on Claude MCP servers! \ud83d\ude80\n\nIn this video, we dive into the world of Model Context Protocol (MCP) and how Claude servers leverage it for advanced AI and machine learning workflows. Whether you're a developer, researcher, or tech enthusiast, this walkthrough will help you demystify MCP, learn the setup process, and connect you with top resources for further exploration.\n\n---\n\n\ud83d\udd39 **What You\u2019ll Learn:**\n- The fundamentals of MCP and why it matters\n- Key features and benefits of Claude MCP servers\n- Step-by-step setup guide \n- How to access and use official documentation\n- A tour of the open-source GitHub repo\n- Real-world use cases and troubleshooting tips\n\n---\n\n\ud83d\udcda **Essential Resources**\n- Official MCP Documentation: https://modelcontextprotocol.io\n- Claude MCP GitHub Repository: https://github.com/anthropics/mcp\n\n---\n\n\ud83c\udfa5 **Credits & Thanks**\n- Video by [Your Channel Name]\n- MCP and Claude trademarks and technologies \u00a9 Anthropic\n- Thanks to the open-source community for their invaluable contributions\n\n---\n\n\ud83d\udd17 **Connect with Us**\n- Twitter: https://twitter.com/yourhandle\n- GitHub: https://github.com/yourusername\n- Contact: your.email@example.com\n\n---\n\n#ClaudeMCP #ModelContextProtocol #AI #MachineLearning #OpenSource #Anthropic\n\n\ud83d\udc4d Like what you see? Don\u2019t forget to like, subscribe, and drop your questions in the comments! Hit the bell \ud83d\udd14 for updates on all things MCP and AI."
+    },
+    "metadata": {
+      "agent_name": "Description Generator Agent",
+      "timestamp": "2024-06-09T13:22:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"video_title\": \"Claude MCP Servers Explained: Setup, Features & Resources\",\n    \"description_hook\": \"Curious about Claude MCP servers and how they can power your next AI project? In this video, we break down everything you need to know about Model Context Protocol (MCP) servers\u2014what they are, how they work, and where to find the most reliable resources to get started.\",\n    \"timestamp_sections\": [\n      \"[00:00] Introduction\",\n      \"[01:15] What is MCP (Model Context Protocol)?\",\n      \"[03:40] Key Features of Claude MCP Servers\",\n      \"[06:10] Setting Up a Claude MCP Server\",\n      \"[09:00] Navigating the Official Docs\",\n      \"[12:20] Exploring the GitHub Repository\",\n      \"[14:30] Use Cases & Best Practices\",\n      \"[17:00] Troubleshooting and Community Support\",\n      \"[19:20] Final Thoughts & Next Steps\"\n    ],\n    \"main_description\": \"Welcome to our comprehensive guide on Claude MCP servers! \ud83d\ude80\\n\\nIn this video, we dive into the world of Model Context Protocol (MCP) and how Claude servers leverage it for advanced AI and machine learning workflows. Whether you're a developer, researcher, or tech enthusiast, this walkthrough will help you demystify MCP, learn the setup process, and connect you with top resources for further exploration.\\n\\n---\\n\\n\ud83d\udd39 **What You\u2019ll Learn:**\\n- The fundamentals of MCP and why it matters\\n- Key features and benefits of Claude MCP servers\\n- Step-by-step setup guide \\n- How to access and use official documentation\\n- A tour of the open-source GitHub repo\\n- Real-world use cases and troubleshooting tips\\n\\n---\\n\\n\ud83d\udcda **Essential Resources**\\n- Official MCP Documentation: https://modelcontextprotocol.io\\n- Claude MCP GitHub Repository: https://github.com/anthropics/mcp\\n\\nStay tuned for pro tips, community insights, and all you need to supercharge your projects with Claude MCP servers!\",\n    \"resources_section\": [\n      \"Official MCP Documentation: https://modelcontextprotocol.io\",\n      \"Claude MCP GitHub Repository: https://github.com/anthropics/mcp\"\n    ],\n    \"credits_section\": [\n      \"Video by [Your Channel Name]\",\n      \"MCP and Claude trademarks and technologies \u00a9 Anthropic\",\n      \"Thanks to the open-source community for their invaluable contributions\"\n    ],\n    \"social_links\": [\n      \"Twitter: https://twitter.com/yourhandle\",\n      \"GitHub: https://github.com/yourusername\",\n      \"Contact: your.email@example.com\"\n    ],\n    \"hashtags\": [\n      \"#ClaudeMCP\",\n      \"#ModelContextProtocol\",\n      \"#AI\",\n      \"#MachineLearning\",\n      \"#OpenSource\",\n      \"#Anthropic\"\n    ],\n    \"call_to_action\": \"\ud83d\udc4d Like what you see? Don\u2019t forget to like, subscribe, and drop your questions in the comments! Hit the bell \ud83d\udd14 for updates on all things MCP and AI.\",\n    \"full_formatted_description\": \"Curious about Claude MCP servers and how they can power your next AI project? In this video, we break down everything you need to know about Model Context Protocol (MCP) servers\u2014what they are, how they work, and where to find the most reliable resources to get started.\\n\\n\u23f0 TIMESTAMPS:\\n[00:00] Introduction\\n[01:15] What is MCP (Model Context Protocol)?\\n[03:40] Key Features of Claude MCP Servers\\n[06:10] Setting Up a Claude MCP Server\\n[09:00] Navigating the Official Docs\\n[12:20] Exploring the GitHub Repository\\n[14:30] Use Cases & Best Practices\\n[17:00] Troubleshooting and Community Support\\n[19:20] Final Thoughts & Next Steps\\n\\n---\\n\\n\ud83c\udf1f **Video Overview**\\nWelcome to our comprehensive guide on Claude MCP servers! \ud83d\ude80\\n\\nIn this video, we dive into the world of Model Context Protocol (MCP) and how Claude servers leverage it for advanced AI and machine learning workflows. Whether you're a developer, researcher, or tech enthusiast, this walkthrough will help you demystify MCP, learn the setup process, and connect you with top resources for further exploration.\\n\\n---\\n\\n\ud83d\udd39 **What You\u2019ll Learn:**\\n- The fundamentals of MCP and why it matters\\n- Key features and benefits of Claude MCP servers\\n- Step-by-step setup guide \\n- How to access and use official documentation\\n- A tour of the open-source GitHub repo\\n- Real-world use cases and troubleshooting tips\\n\\n---\\n\\n\ud83d\udcda **Essential Resources**\\n- Official MCP Documentation: https://modelcontextprotocol.io\\n- Claude MCP GitHub Repository: https://github.com/anthropics/mcp\\n\\n---\\n\\n\ud83c\udfa5 **Credits & Thanks**\\n- Video by [Your Channel Name]\\n- MCP and Claude trademarks and technologies \u00a9 Anthropic\\n- Thanks to the open-source community for their invaluable contributions\\n\\n---\\n\\n\ud83d\udd17 **Connect with Us**\\n- Twitter: https://twitter.com/yourhandle\\n- GitHub: https://github.com/yourusername\\n- Contact: your.email@example.com\\n\\n---\\n\\n#ClaudeMCP #ModelContextProtocol #AI #MachineLearning #OpenSource #Anthropic\\n\\n\ud83d\udc4d Like what you see? Don\u2019t forget to like, subscribe, and drop your questions in the comments! Hit the bell \ud83d\udd14 for updates on all things MCP and AI.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Description Generator Agent\",\n    \"timestamp\": \"2024-06-09T13:22:00Z\"\n  }\n}"
+}

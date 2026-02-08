@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Research & Document Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "tech_content_manager",
+      "type": "Agent",
+      "label": "Tech Content Manager",
+      "nodeCategory": "agent",
+      "agent_id": "6987f75df8f483cee28b9a5d"
+    },
+    {
+      "id": "tech_research_agent",
+      "type": "Agent",
+      "label": "Tech Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6987f6fa42d3c8e48a811501"
+    },
+    {
+      "id": "test_documentation_agent",
+      "type": "Agent",
+      "label": "Test Documentation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6987f70ce4e3f4b304917cc7"
+    },
+    {
+      "id": "description_generator_agent",
+      "type": "Agent",
+      "label": "Description Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6987f730f8f483cee28b9a5c"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Content Package",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "tech_content_manager"
+    },
+    {
+      "source": "tech_content_manager",
+      "target": "tech_research_agent"
+    },
+    {
+      "source": "tech_content_manager",
+      "target": "test_documentation_agent"
+    },
+    {
+      "source": "tech_content_manager",
+      "target": "description_generator_agent"
+    },
+    {
+      "source": "tech_research_agent",
+      "target": "tech_content_manager"
+    },
+    {
+      "source": "test_documentation_agent",
+      "target": "tech_content_manager"
+    },
+    {
+      "source": "description_generator_agent",
+      "target": "tech_content_manager"
+    },
+    {
+      "source": "tech_content_manager",
+      "target": "output_node"
+    }
+  ]
+}
